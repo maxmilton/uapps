@@ -15,6 +15,6 @@
     "bun-plugin-ekscss": "0.0.4",
     "ekscss": "0.0.24",
     "lightningcss": "1.33.0",
-    "purgecss": "8.0.0"
+    "purgecss": "9.1.0"
   }
 }
