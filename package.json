@@ -22,7 +22,7 @@
     "@maxmilton/oxlint-config": "0.0.24",
     "@maxmilton/stylelint-config": "0.4.4",
     "@maxmilton/test-utils": "0.0.18",
-    "@types/bun": "1.4.4",
+    "@types/bun": "1.5.0",
     "@types/node": "26.6.5",
     "happy-dom": "21.0.4",
     "oxfmt": "0.74.0",
@@ -34,5 +34,5 @@
     "typescript": "7.0.2",
     "wrangler": "4.153.0"
   },
-  "packageManager": "bun@1.4.4"
+  "packageManager": "bun@1.5.0"
 }
