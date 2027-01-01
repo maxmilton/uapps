@@ -30,7 +30,7 @@
     "oxlint-tsgolint": "7.0.2005",
     "stylelint": "17.16.0",
     "stylelint-config-standard": "40.0.0",
-    "turbo": "2.11.10",
+    "turbo": "2.11.17",
     "typescript": "7.0.2",
     "wrangler": "4.153.0"
   },
